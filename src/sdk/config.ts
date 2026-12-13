@@ -41,7 +41,8 @@ const SECRET_FIELDS = new Set<SecretField>([
   "perplexityApiKey",
   "geminiApiKey",
   "braveApiKey",
-  "seatsAeroApiKey"
+  "seatsAeroApiKey",
+  "firecrawlApiKey"
 ]);
 
 function isSecretField(name: string): name is SecretField {

@@ -5,7 +5,7 @@ export interface SearchResult {
 }
 
 export interface DocumentExtraction {
-  transport: "http" | "jina" | "gemini" | "github-api" | "github-clone";
+  transport: "http" | "jina" | "firecrawl" | "gemini" | "github-api" | "github-clone";
   completeness: "complete" | "partial" | "unknown";
   warnings: string[];
   generated: boolean;
