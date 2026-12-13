@@ -21,7 +21,7 @@ export const fetchContentSource: Source<FetchContentRequest, FetchEvidencePayloa
   domain: "fetch",
   capabilities: ["fetch", "extract"],
   traits: ["content-capable"],
-  transports: ["http", "jina", "gemini", "github-api", "github-clone"],
+  transports: ["http", "jina", "firecrawl", "gemini", "github-api", "github-clone"],
   async run(req, ctx) {
     ctx.trace.step("source.fetch-content", req.query);
     const result = await fetchContent(req.query, req.signal, ctx, { allowGenerated: req.allowGenerated });

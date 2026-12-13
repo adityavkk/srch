@@ -8,6 +8,7 @@ import { fetchWithContext, type WebSearchContext } from "../upstream/context.js"
 import { readResponseBytes, readResponseText } from "./body.js";
 import { extractWithUrlContext } from "./gemini-url-context.js";
 import { extractGitHub } from "./github.js";
+import { extractWithFirecrawl } from "./firecrawl.js";
 import { extractWithJinaReader } from "./jina.js";
 import { isPdf, extractPdfToMarkdown } from "./pdf.js";
 import { extractRscContent } from "./rsc.js";
@@ -147,6 +148,10 @@ export async function fetchContent(
   const jinaResult = await extractWithJinaReader(url, signal, context);
   signal?.throwIfAborted();
   if (jinaResult) return jinaResult;
+
+  const firecrawlResult = await extractWithFirecrawl(url, signal, context);
+  signal?.throwIfAborted();
+  if (firecrawlResult) return firecrawlResult;
   if (options.allowGenerated === false) return httpResult;
 
   const geminiResult = await extractWithUrlContext(url, signal, context);

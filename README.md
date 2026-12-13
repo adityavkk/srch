@@ -543,7 +543,7 @@ Retrieval is organized into **domains**: stable, typed retrieval spaces. Each do
 | `web` | General web search | Exa, Brave, Perplexity, Gemini |
 | `code` | Code/library/API context | Exa Context, Context7, DeepWiki |
 | `docs` | Local indexed docs | QMD (BM25 + vector + reranking) |
-| `fetch` | Readable page extraction | Readability, Jina, Gemini URL |
+| `fetch` | Readable page extraction | Readability, Jina, Firecrawl, Gemini URL |
 | `social` | Social/Twitter search | Bird (cookie auth) |
 | `flights` | Flight fares (optional) | Fli (Google Flights) |
 | `rewards-flights` | Award availability (optional) | Seats.aero |
@@ -930,7 +930,7 @@ With no arguments, `search` shows a compact status dashboard.
 | Grounded research | Google Search grounding with URL context and claim citations; retrieval-only fallback |
 | Code search | Exa Context API, Context7 (free), DeepWiki (free) |
 | Local docs | QMD SDK (BM25 + vector + reranking) |
-| Page extraction | Readability, Jina Reader, Gemini URL Context |
+| Page extraction | Readability, Jina Reader, Firecrawl (with `firecrawlApiKey`), Gemini URL Context |
 | Social | Bird SDK (Chrome/Safari cookie auth) |
 | Flights | Fli Python SDK (Google Flights) |
 | Rewards flights | Seats.aero API |

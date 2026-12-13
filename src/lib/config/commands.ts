@@ -2,7 +2,7 @@ import { loadConfig, saveConfig, type SearchConfig, type SecretField } from "../
 import type { SearchProvider, WebProvider } from "../core/types.js";
 import { isSearchProvider, isWebProvider, SEARCH_PROVIDERS, WEB_PROVIDERS } from "../search/web-options.js";
 
-const SECRET_FIELDS = new Set(["exaApiKey", "perplexityApiKey", "geminiApiKey", "braveApiKey", "seatsAeroApiKey"] as const);
+const SECRET_FIELDS = new Set(["exaApiKey", "perplexityApiKey", "geminiApiKey", "braveApiKey", "seatsAeroApiKey", "firecrawlApiKey"] as const);
 const PUBLIC_FIELDS = new Set(["provider", "webProviders"] as const);
 
 type PublicField = "provider" | "webProviders";

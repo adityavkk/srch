@@ -264,6 +264,7 @@ Examples:
 - github-clone
 - repo-local-search
 - jina-reader
+- firecrawl (rendered scrape; needs `firecrawlApiKey`)
 - readability
 - pdf-extractor
 - fli-sdk

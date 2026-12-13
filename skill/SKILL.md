@@ -15,6 +15,8 @@ Use `srch` as a TypeScript SDK first. Treat the CLI as a fallback.
 - One-off human check, diagnostics, shell-only consumer, or explicit user request for the CLI: **CLI**.
 - Flights: start with this tool, not browser automation. Read [flight workflow and limitations](../docs/travel.md) before pricing; use browser/airline handoff when the exact party cannot be priced.
 - Avoid CLI/MCP sprawl: no `search ... --json | jq ...` when TS can keep typed objects.
+- Page text: **`fetch`**, not a harness fetch tool that summarizes the page (Claude Code WebFetch). Order: GitHub API, HTTP + Readability, Jina, Firecrawl (only with `firecrawlApiKey`), then Gemini URL context (generated, labeled). If every step comes back empty or blocked and a Firecrawl MCP `firecrawl_scrape` tool exists, use it for that page.
+- Do not use Firecrawl MCP search, agent, or people tools as a default search path; they spend credits. srch `web` comes first.
 
 ## SDK bootstrap
 

@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { getStateDir } from "./state.js";
 import type { SearchProvider, WebProvider } from "./types.js";
 
-export type SecretField = "exaApiKey" | "perplexityApiKey" | "geminiApiKey" | "braveApiKey" | "seatsAeroApiKey";
+export type SecretField = "exaApiKey" | "perplexityApiKey" | "geminiApiKey" | "braveApiKey" | "seatsAeroApiKey" | "firecrawlApiKey";
 export type SecretSource = "fnox" | "op";
 
 export interface SecretRef {
@@ -20,6 +20,7 @@ export interface SearchConfig {
   geminiApiKey?: string;
   braveApiKey?: string;
   seatsAeroApiKey?: string;
+  firecrawlApiKey?: string;
   secrets?: Partial<Record<SecretField, SecretRef>>;
 }
 
